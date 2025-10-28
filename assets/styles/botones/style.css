@@ -1,0 +1,135 @@
+.more-btn::before{
+    content: "🡢";
+    font-family: 'Inter';
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 16px;
+    letter-spacing: 0%;
+    border: #2B2B2B solid 1px;
+    border-radius: 600px;
+    height: 36px;
+    width: 36px;
+    display: inline-flex;
+    color: #2B2B2B;
+    padding: 9px;
+    margin-right: 10px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    opacity: 1;
+    transform: scale(1);
+}
+
+.more-btn{
+    font-family: 'Inter';
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 40px;
+    letter-spacing: -2%;
+    text-decoration: none;
+    color: #2B2B2B;
+    margin-bottom: 2rem;
+    height: 40px;
+    width: 150px;
+    border: transparent solid 1px;
+    border-radius: 600px;
+    padding: 0;
+    background-color: transparent;
+    display: inline-block;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.more-btn::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+    background-color: #C30001;
+    border-radius: 600px;
+    transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    z-index: -1;
+}
+
+/* La flecha original se desvanece cuando se hace hover */
+.more-btn:hover::before:first-child {
+    opacity: 0;
+    transform: scale(0.3) translateX(-20px);
+}
+
+.more-btn:hover{
+    font-family: 'Inter';
+    /*font-weight: 700;*/
+    /*font-size: 14px;*/
+    /*line-height: 36px;*/
+    /*letter-spacing: 0%;*/
+    /*text-transform: uppercase;
+    /*border: #2B2B2B solid 1px;*/
+    border: none;
+    border-radius: 600px;
+    padding: 0 50px 0 15px;
+    padding-left: 27px;
+    background-color: transparent;
+    color: #FFF;
+    height: 40px;
+    margin-bottom: 2rem;
+    margin-left: .1rem;
+    width: 150px;
+    /*transform: translateY(-2px);*/
+    /*box-shadow: 0 4px 12px rgba(195, 0, 1, 0.3);*/
+    z-index: 1;
+    text-align: left;
+    white-space: nowrap;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.more-btn:hover::after {
+    width: 100%;
+}
+
+.more-btn:hover {
+    position: relative;
+}
+
+.more-btn:hover::before {
+    content: '🡥';
+    position: absolute;
+    top: 30%;
+    left: 115px;
+    color: #FFF;
+    z-index: 2;
+    display: inline-block;
+    width: auto;
+    height: auto;
+    background-color: transparent;
+    border: none;
+    border-radius: 0;
+    padding: 0;
+    margin: 0;
+    opacity: 1;
+    transform: scale(1) translateX(0);
+    font-family: 'Inter';
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    animation: slideInFromLeft 0.3s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+/* Animación para que la flecha aparezca desde la izquierda */
+@keyframes slideInFromLeft {
+    0% {
+        opacity: 0;
+        transform: translateX(-30px) scale(0.8);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0) scale(1);
+    }
+}
+
+.more-btn-container{
+    height: 40px;
+    margin-top:1rem;
+    margin-bottom: 2rem;
+    margin-left: 16px;
+}

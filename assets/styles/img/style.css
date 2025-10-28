@@ -1,0 +1,27 @@
+.img-item{
+    width: 300px;
+    height: 300px;
+    transition: filter 0.4s ease-in-out;
+    cursor: pointer;
+}
+
+.img-item:hover{
+    filter: grayscale(100%);
+}
+
+.custom-img-item{
+    width: 300px;
+    height: 300px;
+    transition: filter 0.4s ease-in-out;
+    cursor: pointer;
+}
+
+/* Cuando el contenedor tiene hover, todas las imágenes se ponen en escala de grises */
+.custom-img-galery:hover .custom-img-item {
+    filter: grayscale(100%);
+}
+
+/* Excepto la imagen sobre la que específicamente se hace hover, que mantiene el color */
+.custom-img-galery:hover .custom-img-item:hover {
+    filter: grayscale(0%);
+}
